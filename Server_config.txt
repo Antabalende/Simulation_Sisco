@@ -1,0 +1,14 @@
+Server: PT-Server
+Interface: FastEthernet0
+IP Address: 192.168.10.10
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.10.1
+DHCP Pool: 192.168.10.2 - 192.168.10.254
+VLAN: 10
+
+Server: PT-Server
+Interface: FastEthernet1
+IP Address: 192.168.20.10
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.20.1
+VLAN: 20
